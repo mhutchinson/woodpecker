@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.4
 
 require (
-	filippo.io/sunlight v0.10.0
+	filippo.io/sunlight v0.10.3
 	github.com/charmbracelet/bubbles v1.0.0
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.0
@@ -15,14 +15,14 @@ require (
 	github.com/transparency-dev/merkle v0.0.2
 	github.com/transparency-dev/serverless-log v0.0.0-20240507164215-bf5370b31f94
 	github.com/transparency-dev/trillian-tessera v0.0.0-20240827143803-0cfc4330d4f8
-	golang.org/x/mod v0.41.0
-	golang.org/x/sync v0.23.0
+	golang.org/x/mod v0.43.0
+	golang.org/x/sync v0.25.0
 	k8s.io/klog/v2 v2.140.0
 )
 
 require (
 	filippo.io/mldsa v0.0.0-20260711112038-ff3f469cee29 // indirect
-	filippo.io/torchwood v0.10.0 // indirect
+	filippo.io/torchwood v0.10.1-0.20261024135344-1c05157b1fd2 // indirect
 	github.com/atotto/clipboard v0.1.4 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/charmbracelet/colorprofile v0.4.1 // indirect
